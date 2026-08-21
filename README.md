@@ -44,18 +44,12 @@
 
 ### Шаги установки
 
-1. **Клонирование репозитория**
-```bash
-git clone https://github.com/SwordsRuby/shop-site-lar
-cd shop-site-lar
-```
-
-2. **Установка зависимостей**
+1. **Установка зависимостей**
 ```bash
 composer install
 ```
 
-3. **Настройка окружения**
+2. **Настройка окружения**
 ```bash
 cp .env.example .env
 ```
@@ -69,22 +63,22 @@ DB_USERNAME=your_username
 DB_PASSWORD=your_password
 ```
 
-4. **Генерация ключа приложения**
+3. **Генерация ключа приложения**
 ```bash
 php artisan key:generate
 ```
 
-5. **Создание символической ссылки для storage**
+4. **Создание символической ссылки для storage**
 ```bash
 php artisan storage:link
 ```
 
-6. **Запуск миграций и сидеров**
+5. **Запуск миграций и сидеров**
 ```bash
 php artisan migrate --seed
 ```
 
-7. **Запуск сервера разработки**
+6. **Запуск сервера разработки**
 ```bash
 php artisan serve
 ```
